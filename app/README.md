@@ -13,12 +13,16 @@ npm test             # dictionary tests
 npm run build && node tests/e2e.mjs   # browser checks, needs Playwright
 ```
 
-Android needs the Android SDK, NDK, JDK 17+ and Rust:
+Android needs the Android SDK (platform 37), NDK, JDK 17+ and Rust, with
+`ANDROID_HOME` and `NDK_HOME` set:
 
 ```bash
 rustup target add aarch64-linux-android
-npm run tauri android build -- --debug --apk --target aarch64
+npm run tauri android build -- --apk --target aarch64
 ```
+
+The APK is unsigned; sign it with `apksigner` before installing. It has not been
+tested on a real phone yet.
 
 ## How it works
 

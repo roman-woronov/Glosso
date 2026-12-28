@@ -1,0 +1,2 @@
+{ "name": "Glosso", "short_name": "Glosso", "start_url": "/", "display": "standalone", "background_color": "#fcfcfa", "theme_color": "#fcfcfa",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

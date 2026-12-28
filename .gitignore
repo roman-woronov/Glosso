@@ -23,3 +23,8 @@ misc/
 /.vscode/
 /.claude/
 /.idea/
+
+# Prototype app
+app/node_modules/
+app/dist/
+__pycache__/

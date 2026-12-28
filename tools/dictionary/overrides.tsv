@@ -1,0 +1,122 @@
+# Hand-checked entries for very common words that Ding covers badly.
+# word <tab> kind|plural|meaning;meaning   (repeat the line for another kind)
+# =form <tab> lemma/kind                   (this form is only ever that kind)
+im	prep||in the (in + dem)
+am	prep||at the;on the (an + dem)
+zum	prep||to the;for the (zu + dem)
+zur	prep||to the;for the (zu + der)
+vom	prep||from the;of the (von + dem)
+beim	prep||at the;while doing (bei + dem)
+ins	prep||into the (in + das)
+ans	prep||to the;onto the (an + das)
+aufs	prep||onto the (auf + das)
+fürs	prep||for the (für + das)
+ums	prep||around the (um + das)
+durchs	prep||through the (durch + das)
+der	art||the (masculine, also feminine or plural after some cases)
+der	pron||who;which;that
+die	art||the (feminine or plural)
+die	pron||who;which;that
+das	art||the (neuter)
+das	pron||that;which;this
+den	art||the (accusative masculine, or dative plural)
+den	pron||whom;which;that
+dem	art||the (dative)
+dem	pron||whom;which
+des	art||of the (genitive)
+ein	art||a;an
+ein	num||one
+eine	art||a;an (feminine)
+eine	num||one
+einen	art||a;an (accusative)
+einen	num||one
+einem	art||a;an (dative)
+einem	num||one
+einer	art||a;an (dative or genitive, feminine)
+einer	pron||one;someone
+eines	art||of a;of an (genitive)
+eines	pron||one
+er	pron||he;it
+sie	pron||she;they;her;them;it
+Sie	pron||you (polite)
+es	pron||it
+ihn	pron||him;it
+ihm	pron||him;to him;it
+ihnen	pron||them;to them
+Ihnen	pron||you;to you (polite)
+ihr	pron||her;their;to her;you (plural)
+ihre	pron||her;their
+ihren	pron||her;their
+ihrem	pron||her;their
+ihrer	pron||her;their;of her;of them
+mich	pron||me;myself
+mir	pron||me;to me;myself
+dich	pron||you;yourself
+dir	pron||you;to you;yourself
+uns	pron||us;to us;ourselves
+euch	pron||you;to you;yourselves (plural)
+sich	pron||himself;herself;itself;themselves;oneself;each other
+man	pron||one;you;people (in general)
+oder	conj||or
+und	conj||and
+weder	conj||neither (weder … noch: neither … nor)
+sowohl	conj||both (sowohl … als auch: both … and)
+desto	conj||the (je … desto: the … the)
+zwar	adv||admittedly;it is true;namely (und zwar)
+hin	adv||there;towards (away from the speaker)
+her	adv||here;from (towards the speaker);ago
+hinein	adv||in;into
+heran	adv||up to;near;closer
+doch	adv||yet;still;after all;yes (contradicting a no)
+doch	conj||but;however
+schon	adv||already;yet;certainly;all right
+wohl	adv||probably;presumably;well
+ja	adv||yes;indeed;after all
+nun	adv||now;well
+denn	conj||because;for
+denn	adv||then (in questions)
+mit	prep||with;by
+zu	prep||to;at;for
+zu	adv||too;closed
+nach	prep||after;to;towards;according to
+vor	prep||before;in front of;ago
+auf	prep||on;onto;at;for
+auf	adv||up;open
+gar	adv||at all;even
+gar	adj||cooked;done
+langsam	adj||slow
+langsam	adv||slowly;gradually
+mehr	adv||more
+machen	v||to make;to do
+haben	v||to have
+sein	v||to be
+sein	pron||his;its
+werden	v||to become;will (future);to be (passive)
+lassen	v||to let;to leave;to have something done
+gehen	v||to go;to walk;to work;to leave
+wollen	v||to want;to intend to
+wollen	adj||woollen
+sagen	v||to say;to tell
+halten	v||to hold;to stop;to keep;to consider
+imstande	adv||able (imstande sein: to be able to)
+Schwester	f|Schwestern|sister;nurse
+=bin	sein/v
+=bist	sein/v
+=ist	sein/v
+=sind	sein/v
+=seid	sein/v
+=war	sein/v
+=warst	sein/v
+=waren	sein/v
+=wart	sein/v
+=gewesen	sein/v
+=wäre	sein/v
+=wärst	sein/v
+=wären	sein/v
+=sei	sein/v
+=seien	sein/v
+Haus	n|Häuser|house;home;building
+gewöhnen	v||to get used to;to accustom
+=gewöhnt	gewöhnen/v
+herbei	adv||here;over here (towards the speaker)
+hie	adv||here (hie und da: now and then)

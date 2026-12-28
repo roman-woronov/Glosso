@@ -127,6 +127,11 @@ const common = (name, touch) => async (page) => {
   await page.waitForTimeout(300)
   check(`${name}: text size works`, (await size()) > small)
   await shot('dark')
+  await page.goBack()
+  check(`${name}: back closes the book`, await page.getByRole('heading', { name: /Read German/ }).isVisible())
+  await openSample(page)
+  await page.getByRole('button', { name: 'Close book' }).click()
+  await page.getByRole('heading', { name: /Read German/ }).waitFor()
   await page.reload()
   check(`${name}: theme is remembered`, (await page.locator('html').getAttribute('data-theme')) === 'dark')
 }
